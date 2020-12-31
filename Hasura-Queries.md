@@ -1,5 +1,5 @@
 ## Get Ranges for compounds
-gql`
+gql```
 query units_aggregate_range_fin_monthly_payment {
   units_aggregate(
     where:{
@@ -12,4 +12,4 @@ query units_aggregate_range_fin_monthly_payment {
     }
   }
 }
-`
+```
